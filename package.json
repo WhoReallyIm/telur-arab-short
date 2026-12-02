@@ -1,0 +1,26 @@
+{
+  "name": "telur-short",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sebutir Jadi Seratus: video bisu 84 s, kartu 2D di dunia 3D bertema Arab klasik (Remotion + three.js)",
+  "scripts": {
+    "start": "remotion studio src/index.ts",
+    "check:story": "tsx scripts/check-story.ts",
+    "typecheck": "tsc --noEmit",
+    "still": "remotion still src/index.ts TelurShort out/still.png --frame=60 --scale=0.5 --gl=swangle",
+    "render": "remotion render src/index.ts TelurShort out/telur.mp4 --codec=h264 --crf=16 --scale=1.3333 --muted --gl=swangle"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "^4.0.0",
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/three": "0.170.0",
+    "tsx": "4.19.2",
+    "typescript": "5.6.3"
+  }
+}

@@ -28,7 +28,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: npm
       - run: npm install --no-audit --no-fund
       - run: npm run check:story
       - name: Typecheck (tidak memblokir render; periksa log bila merah)
@@ -46,7 +45,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: npm
       - name: Pustaka sistem untuk Chrome
         run: |
           sudo apt-get update
@@ -79,7 +77,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-          cache: npm
       - name: Pustaka sistem untuk Chrome
         run: |
           sudo apt-get update
